@@ -1,0 +1,42 @@
+name: Project inquiry
+description: Tell me about your agent / multi-tenant system — reply within 24–48h.
+title: "[Inquiry] "
+labels: ["inquiry"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reaching out. Heads-up: this opens a **public** GitHub thread — share only
+        what you're comfortable with. We can move to email or a call right after the first reply.
+  - type: dropdown
+    id: engagement
+    attributes:
+      label: What are you looking for?
+      options:
+        - The install — governance wired into my codebase
+        - The audit — read-only RLS / agent-write-safety review
+        - Something else / not sure yet
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: What are you building?
+      description: The agent/system in one or two sentences — stack, and what it writes to (DB, deploys, merges, payments).
+      placeholder: "e.g. a support agent on FastAPI + Supabase that can update customer records and issue refunds"
+    validations:
+      required: true
+  - type: input
+    id: timeline
+    attributes:
+      label: Timeline
+      description: When do you want this shipped or audited?
+    validations:
+      required: false
+  - type: input
+    id: contact
+    attributes:
+      label: Preferred contact (optional)
+      description: Email / LinkedIn / X if you'd rather continue off-GitHub. Leave empty to keep it here.
+    validations:
+      required: false
