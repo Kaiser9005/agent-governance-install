@@ -6,6 +6,13 @@
 <title>AI-agent governance install — ship autonomous agents to production, safely</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <meta name="description" content="I install AI-agent governance into your codebase: human-in-the-loop gates, RLS multi-tenant isolation, evals, and a harness that reviews its own work before it merges. Freelance / consulting.">
+<!-- ANALYTICS (inactive — agent-prepared, owner-activated · FOF-1575)
+     Option A (recommended, free tier): PostHog EU — create an account at eu.posthog.com,
+       copy the JS snippet from Settings → Project → Web snippet, paste it right below this
+       comment, merge to main (GitHub Pages auto-publishes).
+     Option B: Plausible ($9/mo) — paste:
+       <script defer data-domain="kaiser9005.github.io" src="https://plausible.io/js/script.js"></script>
+     Until activated, this page is analytics-free by design (no cookie banner needed). -->
 <style>
  :root{--ink:#15171f;--accent:#3ddc84;--warn:#ffd166;--bg:#f6f7fb;--mut:#5b6172}
  *{box-sizing:border-box} body{font:16px/1.6 -apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);margin:0}
@@ -42,7 +49,7 @@
   <a class="cta" href="#book">Book a call</a>
   <a class="cta alt" href="#how">How it works</a>
   <div class="proofbar">
-    <span class="chip">400+ merged PRs (26 gate-auto-merged)</span>
+    <span class="chip">500+ merged PRs (26 gate-auto-merged)</span>
     <span class="chip">447 tables · 446 RLS-enabled</span>
     <span class="chip">846 RLS policies</span>
     <span class="chip">9-gate auto-merge + independent-model oracle</span>
@@ -104,7 +111,7 @@
    I'm a self-taught engineer who spent three years building production agentic systems — and I designed
    the <strong>governance</strong> that made them safe to run. The proof is public and runnable:
    <ul class="checks" style="margin-top:.7rem">
-     <li><strong>harness-demo</strong> — the fail-closed verdict core (9 gates + oracle), 48 passing fixtures, an honest "how it can still fail" section. <a href="https://github.com/Kaiser9005/harness-demo">github.com/Kaiser9005/harness-demo</a></li>
+     <li><strong>harness-demo</strong> — the fail-closed verdict core (9 gates + oracle), 48 passing assertions, an honest "how it can still fail" section. <a href="https://github.com/Kaiser9005/harness-demo">github.com/Kaiser9005/harness-demo</a></li>
      <li><strong>agent-guardrails</strong> — tiered HITL governance in ~250 lines, zero deps. <a href="https://github.com/Kaiser9005/agent-guardrails">github.com/Kaiser9005/agent-guardrails</a></li>
      <li><strong>multi-tenant RLS starter</strong> — isolation as a Postgres guarantee. <a href="https://github.com/Kaiser9005/fastapi-supabase-multitenant-starter">the repo</a></li>
    </ul>
@@ -125,9 +132,16 @@
     <div class="card"><h3>The audit</h3><p>Read-only RLS / agent-write-safety review → a triaged report + exact remediation. Fixed fee, same week.</p></div>
   </div>
   <p style="margin-top:1.3rem">
-    <a class="cta" href="https://github.com/Kaiser9005">Book a call — DM me on GitHub →</a>
+    <a class="cta" href="https://github.com/Kaiser9005/agent-governance-install/issues/new?template=project-inquiry.yml">Start a project inquiry →</a>
+    <a class="cta alt" href="https://github.com/Kaiser9005">GitHub profile</a>
   </p>
-  <p style="font-size:.85rem;color:var(--mut)">Reach me via my <a href="https://github.com/Kaiser9005">GitHub profile</a> (issues / discussions / profile contact). Dedicated booking link coming soon.</p>
+  <p style="font-size:.85rem;color:var(--mut)">The inquiry opens a tracked thread on GitHub (public — share only
+  what you're comfortable with; we move to email or a call from the first reply).</p>
+  <!-- TALLY FORM (inactive alternative · FOF-1575) — for a PRIVATE form instead of the public
+       GitHub inquiry: create a free form at tally.so, then swap the CTA href above for
+       https://tally.so/r/YOUR_FORM_ID -->
+  <!-- MAILTO (inactive — activate once a public email is chosen · identity call)
+       <a class="cta alt" href="mailto:YOUR_PUBLIC_EMAIL?subject=Project%20inquiry%20%E2%80%94%20agent%20governance">Email me</a> -->
 </div></section>
 
 <footer><div class="wrap">
